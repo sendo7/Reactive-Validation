@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+.gradle/
+*.apk
+*.aab
+*.dex
+
+# Local config (machine-specific SDK path)
+local.properties
+
+# Office temp/lock files
+~$*
+*.pptx
+
+# Claude / Conductor local state
+.remember/
+.claude/
+conductor/
+CLAUDE.md
+
+# OS
+.DS_Store
+Thumbs.db
